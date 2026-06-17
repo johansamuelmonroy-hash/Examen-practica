@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Promoción de Vida Saludable</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Trebuchet MS', sans-serif;
+}
+
+body{
+    background:#f5f1e8;
+}
+
+header{
+    background:#2d6a4f;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:45px;
+}
+
+header p{
+    margin-top:10px;
+}
+
+.menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+    padding:25px;
+    max-width:900px;
+    margin:auto;
+}
+
+.boton{
+    border:none;
+    padding:18px;
+    border-radius:12px;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.valores{
+    background:#40916c;
+}
+
+.prevencion{
+    background:#bc6c25;
+}
+
+.salud{
+    background:#1b9aaa;
+}
+
+.encuesta{
+    background:#6d597a;
+}
+
+.contenido{
+    display:none;
+    max-width:900px;
+    margin:20px auto;
+    background:white;
+    border-left:10px solid #40916c;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.activo{
+    display:block;
+}
+
+h2{
+    color:#2d6a4f;
+    margin-bottom:15px;
+}
+
+h3{
+    margin-top:15px;
+    color:#bc6c25;
+}
+
+p{
+    line-height:1.7;
+}
+
+footer{
+    margin-top:30px;
+    background:#344e41;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Promoción de Vida Saludable</h1>
+    <p>Salud psicológica, salud física y bienestar escolar</p>
+    <p>Proyecto Escolar</p>
+</header>
+
+<div class="menu">
+    <button class="boton valores" onclick="mostrar('valores')">Valores</button>
+    <button class="boton prevencion" onclick="mostrar('prevencion')">Prevención</button>
+    <button class="boton salud" onclick="mostrar('salud')">Vida Saludable</button>
+    <button class="boton encuesta" onclick="mostrar('encuesta')">Encuesta</button>
+</div>
+
+<div id="valores" class="contenido activo">
+    <h2>Valores</h2>
+
+    <p>
+        Los valores son principios que guían nuestra conducta y ayudan
+        a construir una convivencia sana dentro de la escuela y la comunidad.
+    </p>
+
+    <h3>Erradicar la Violencia</h3>
+    <p>
+        La violencia afecta el bienestar de las personas. Promover el respeto,
+        la empatía y la tolerancia ayuda a crear ambientes más seguros.
+    </p>
+
+    <h3>Violentómetro</h3>
+    <p>
+        El violentómetro es una herramienta que permite identificar diferentes
+        tipos y niveles de violencia para prevenir situaciones de riesgo.
+    </p>
+</div>
+
+<div id="prevencion" class="contenido">
+    <h2>Prevención</h2>
+
+    <p>
+        La prevención consiste en tomar medidas para evitar problemas que
+        puedan afectar la salud y la convivencia.
+    </p>
+
+    <h3>Prevención de la Violencia</h3>
+    <p>
+        El diálogo, el respeto y la comunicación ayudan a prevenir conflictos
+        y fortalecer las relaciones entre las personas.
+    </p>
+
+    <h3>Convivencia Escolar</h3>
+    <p>
+        Una convivencia positiva favorece el aprendizaje y el bienestar
+        de toda la comunidad educativa.
+    </p>
+</div>
+
+<div id="salud" class="contenido">
+    <h2>Vida Saludable</h2>
+
+    <h3>Salud Psicológica</h3>
+    <p>
+        Es el estado de bienestar emocional que permite afrontar las
+        situaciones de la vida diaria de manera adecuada.
+    </p>
+
+    <h3>Salud Física</h3>
+    <p>
+        Se mantiene mediante una alimentación equilibrada, actividad física
+        constante y descanso suficiente.
+    </p>
+
+    <h3>Consumo de Bebidas Azucaradas</h3>
+    <p>
+        El exceso de bebidas azucaradas puede provocar sobrepeso, obesidad
+        y otras enfermedades relacionadas con la salud.
+    </p>
+
+    <h3>Alimentos Procesados</h3>
+    <p>
+        Estos productos suelen contener grandes cantidades de azúcar,
+        sodio y grasas, por lo que deben consumirse con moderación.
+    </p>
+
+    <h3>Índice de Masa Corporal (IMC)</h3>
+    <p>
+        El IMC es una medida utilizada para relacionar el peso y la estatura
+        de una persona y conocer si tiene un peso adecuado.
+    </p>
+</div>
+
+<div id="encuesta" class="contenido">
+    <h2>Encuesta</h2>
+
+    <p>1. ¿Cuántos vasos de agua consumes diariamente?</p>
+    <br>
+
+    <p>2. ¿Cuántos días realizas actividad física a la semana?</p>
+    <br>
+
+    <p>3. ¿Consumes bebidas azucaradas con frecuencia?</p>
+    <br>
+
+    <p>4. ¿Conoces qué es el IMC?</p>
+    <br>
+
+    <p>5. ¿Consideras importantes los valores para evitar la violencia?</p>
+    <br>
+
+    <p>6. ¿Has escuchado hablar del violentómetro?</p>
+</div>
+
+<footer>
+    Proyecto Escolar - Promoción de Vida Saludable
+</footer>
+
+<script>
+function mostrar(id){
+
+let secciones = document.querySelectorAll(".contenido");
+
+secciones.forEach(seccion =>{
+    seccion.classList.remove("activo");
+});
+
+document.getElementById(id).classList.add("activo");
+}
+</script>
+
+</body>
+</html>
